@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a562643376.github.io/AIPM/sitemap.xml
